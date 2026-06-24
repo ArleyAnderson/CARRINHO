@@ -1,5 +1,5 @@
 let totalGeral;
-Limpar ();
+limpar ();
 
 function adicionar() {
 // recuperar os dados do produto selecionado e da quantidade
@@ -18,8 +18,6 @@ totalGeral = totalGeral + preço;
 let campoTotal = document.getElementById('valor-total');   
 campoTotal.textContent = `R$ ${totalGeral}`;
 document.getElementById ('quantidade').value = 0;
-let valortotal = document.getElementById ('valor-total');
-valortotal = `R$${valorTotal}`;
 
 }
 
